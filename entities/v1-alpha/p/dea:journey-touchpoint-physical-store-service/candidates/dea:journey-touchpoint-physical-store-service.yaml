@@ -1,0 +1,26 @@
+id: dea:journey-touchpoint-physical-store-service
+type: JourneyTouchpoint
+name: Physical store / branch — Service and support
+description: The physical store / branch touchpoint as exercised in the service and support journey stage.
+  The post-transaction journey stage in which the customer uses and services the offering (NN/g journey-mapping
+  guide stage taxonomy). A cross-industry journey-touchpoint archetype composed from published channel
+  and stage enumerations (see evidence).
+version: 0.1.0
+lifecycle_status: proposed
+evidence:
+  sources:
+  - kind: published-document
+    reference: NN/g customer-journey mapping guide (https://www.nngroup.com/articles/customer-journey-mapping/);
+      Salesforce customer-journey channels inventory (https://www.salesforce.com/resources/articles/customer-journey/)
+  rationale: 'Composition of published enumerations: the channel and the journey stage are each traceable
+    to the cited publications; the archetype names their intersection. No unpublished touchpoint is asserted.'
+metadata:
+  catalog: technehub-labs/dea-catalog-journey-touchpoints
+  metamodel_version: v0.8.0
+  industries:
+  - cross-industry
+  sub_classification: 'channel: Physical store / branch; stage: Service and support'
+tags:
+- cross-industry
+- stage-service
+- channel-physical-store

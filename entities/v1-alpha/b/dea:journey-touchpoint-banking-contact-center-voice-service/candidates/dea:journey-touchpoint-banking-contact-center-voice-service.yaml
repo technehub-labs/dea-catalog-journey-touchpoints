@@ -1,0 +1,28 @@
+id: dea:journey-touchpoint-banking-contact-center-voice-service
+type: JourneyTouchpoint
+name: Branch advisor meeting (banking)
+description: 'The sector-specific form of the contact center (voice) touchpoint in the service and support
+  journey stage: Branch advisor meeting. Industry extension of a cross-industry archetype; the sector
+  journey-map publication naming this form is cited (see evidence).'
+version: 0.1.0
+lifecycle_status: proposed
+evidence:
+  sources:
+  - kind: published-document
+    reference: NN/g customer-journey mapping guide (https://www.nngroup.com/articles/customer-journey-mapping/);
+      Salesforce customer-journey channels inventory (https://www.salesforce.com/resources/articles/customer-journey/)
+  - kind: published-document
+    reference: Published retail-banking customer journey maps (branch as a service-stage touchpoint)
+  rationale: 'Composition of published enumerations: the channel and the journey stage are each traceable
+    to the cited publications; the archetype names their intersection. No unpublished touchpoint is asserted.'
+metadata:
+  catalog: technehub-labs/dea-catalog-journey-touchpoints
+  metamodel_version: v0.8.0
+  industries:
+  - cross-industry
+  - banking
+  sub_classification: 'sector: banking; channel: Contact center (voice); stage: Service and support'
+tags:
+- banking
+- stage-service
+- channel-contact-center-voice
