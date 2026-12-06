@@ -1,10 +1,10 @@
 catalog:
   abbreviation: JT
   counts:
-    candidates: 142
-    canonical: 0
+    candidates: 0
+    canonical: 142
     entities: 142
-    open_change_requests: 1
+    open_change_requests: 2
     research_files: 0
     retired: 0
   cross_cutting:
@@ -17,1568 +17,1568 @@ catalog:
 
     '
   entities:
-  - candidate_count: 2
-    canonical_count: 0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-banking-contact-center-voice-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-contact-center-voice-service/candidates/dea:journey-touchpoint-banking-contact-center-voice-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-contact-center-voice-service/dea:journey-touchpoint-banking-contact-center-voice-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-banking-mobile-app-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-mobile-app-purchase/candidates/dea:journey-touchpoint-banking-mobile-app-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-mobile-app-purchase/dea:journey-touchpoint-banking-mobile-app-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-banking-physical-store-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-physical-store-purchase/candidates/dea:journey-touchpoint-banking-physical-store-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-physical-store-purchase/dea:journey-touchpoint-banking-physical-store-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-billing-statements-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-awareness/candidates/dea:journey-touchpoint-billing-statements-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-awareness/dea:journey-touchpoint-billing-statements-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-billing-statements-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-consideration/candidates/dea:journey-touchpoint-billing-statements-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-consideration/dea:journey-touchpoint-billing-statements-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-billing-statements-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-loyalty/candidates/dea:journey-touchpoint-billing-statements-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-loyalty/dea:journey-touchpoint-billing-statements-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-billing-statements-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-purchase/candidates/dea:journey-touchpoint-billing-statements-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-purchase/dea:journey-touchpoint-billing-statements-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-billing-statements-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-service/candidates/dea:journey-touchpoint-billing-statements-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-service/dea:journey-touchpoint-billing-statements-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-chatbot-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-awareness/candidates/dea:journey-touchpoint-chatbot-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-awareness/dea:journey-touchpoint-chatbot-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-chatbot-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-consideration/candidates/dea:journey-touchpoint-chatbot-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-consideration/dea:journey-touchpoint-chatbot-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-chatbot-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-loyalty/candidates/dea:journey-touchpoint-chatbot-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-loyalty/dea:journey-touchpoint-chatbot-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-chatbot-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-purchase/candidates/dea:journey-touchpoint-chatbot-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-purchase/dea:journey-touchpoint-chatbot-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-chatbot-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-service/candidates/dea:journey-touchpoint-chatbot-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-service/dea:journey-touchpoint-chatbot-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-commerce-media-marketplace-listing-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-commerce-media-marketplace-listing-consideration/candidates/dea:journey-touchpoint-commerce-media-marketplace-listing-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-commerce-media-marketplace-listing-consideration/dea:journey-touchpoint-commerce-media-marketplace-listing-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-community-forum-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-awareness/candidates/dea:journey-touchpoint-community-forum-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-awareness/dea:journey-touchpoint-community-forum-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-community-forum-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-consideration/candidates/dea:journey-touchpoint-community-forum-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-consideration/dea:journey-touchpoint-community-forum-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-community-forum-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-loyalty/candidates/dea:journey-touchpoint-community-forum-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-loyalty/dea:journey-touchpoint-community-forum-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-community-forum-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-purchase/candidates/dea:journey-touchpoint-community-forum-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-purchase/dea:journey-touchpoint-community-forum-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-community-forum-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-service/candidates/dea:journey-touchpoint-community-forum-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-service/dea:journey-touchpoint-community-forum-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-contact-center-voice-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-awareness/candidates/dea:journey-touchpoint-contact-center-voice-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-awareness/dea:journey-touchpoint-contact-center-voice-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-contact-center-voice-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-consideration/candidates/dea:journey-touchpoint-contact-center-voice-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-consideration/dea:journey-touchpoint-contact-center-voice-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-contact-center-voice-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-loyalty/candidates/dea:journey-touchpoint-contact-center-voice-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-loyalty/dea:journey-touchpoint-contact-center-voice-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-contact-center-voice-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-purchase/candidates/dea:journey-touchpoint-contact-center-voice-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-purchase/dea:journey-touchpoint-contact-center-voice-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-contact-center-voice-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-service/candidates/dea:journey-touchpoint-contact-center-voice-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-service/dea:journey-touchpoint-contact-center-voice-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-direct-mail-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-awareness/candidates/dea:journey-touchpoint-direct-mail-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-awareness/dea:journey-touchpoint-direct-mail-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-direct-mail-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-consideration/candidates/dea:journey-touchpoint-direct-mail-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-consideration/dea:journey-touchpoint-direct-mail-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-direct-mail-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-loyalty/candidates/dea:journey-touchpoint-direct-mail-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-loyalty/dea:journey-touchpoint-direct-mail-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-direct-mail-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-purchase/candidates/dea:journey-touchpoint-direct-mail-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-purchase/dea:journey-touchpoint-direct-mail-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-direct-mail-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-service/candidates/dea:journey-touchpoint-direct-mail-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-service/dea:journey-touchpoint-direct-mail-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-documentation-portal-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-awareness/candidates/dea:journey-touchpoint-documentation-portal-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-awareness/dea:journey-touchpoint-documentation-portal-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-documentation-portal-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-consideration/candidates/dea:journey-touchpoint-documentation-portal-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-consideration/dea:journey-touchpoint-documentation-portal-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-documentation-portal-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-loyalty/candidates/dea:journey-touchpoint-documentation-portal-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-loyalty/dea:journey-touchpoint-documentation-portal-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-documentation-portal-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-purchase/candidates/dea:journey-touchpoint-documentation-portal-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-purchase/dea:journey-touchpoint-documentation-portal-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-documentation-portal-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-service/candidates/dea:journey-touchpoint-documentation-portal-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-service/dea:journey-touchpoint-documentation-portal-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-education-events-webinars-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-education-events-webinars-awareness/candidates/dea:journey-touchpoint-education-events-webinars-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-education-events-webinars-awareness/dea:journey-touchpoint-education-events-webinars-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-education-live-chat-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-education-live-chat-consideration/candidates/dea:journey-touchpoint-education-live-chat-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-education-live-chat-consideration/dea:journey-touchpoint-education-live-chat-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-email-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-awareness/candidates/dea:journey-touchpoint-email-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-awareness/dea:journey-touchpoint-email-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-email-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-consideration/candidates/dea:journey-touchpoint-email-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-consideration/dea:journey-touchpoint-email-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-email-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-loyalty/candidates/dea:journey-touchpoint-email-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-loyalty/dea:journey-touchpoint-email-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-email-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-purchase/candidates/dea:journey-touchpoint-email-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-purchase/dea:journey-touchpoint-email-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-email-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-service/candidates/dea:journey-touchpoint-email-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-service/dea:journey-touchpoint-email-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-events-webinars-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-awareness/candidates/dea:journey-touchpoint-events-webinars-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-awareness/dea:journey-touchpoint-events-webinars-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-events-webinars-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-consideration/candidates/dea:journey-touchpoint-events-webinars-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-consideration/dea:journey-touchpoint-events-webinars-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-events-webinars-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-loyalty/candidates/dea:journey-touchpoint-events-webinars-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-loyalty/dea:journey-touchpoint-events-webinars-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-events-webinars-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-purchase/candidates/dea:journey-touchpoint-events-webinars-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-purchase/dea:journey-touchpoint-events-webinars-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-events-webinars-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-service/candidates/dea:journey-touchpoint-events-webinars-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-service/dea:journey-touchpoint-events-webinars-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-field-service-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-awareness/candidates/dea:journey-touchpoint-field-service-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-awareness/dea:journey-touchpoint-field-service-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-field-service-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-consideration/candidates/dea:journey-touchpoint-field-service-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-consideration/dea:journey-touchpoint-field-service-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-field-service-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-loyalty/candidates/dea:journey-touchpoint-field-service-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-loyalty/dea:journey-touchpoint-field-service-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-field-service-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-purchase/candidates/dea:journey-touchpoint-field-service-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-purchase/dea:journey-touchpoint-field-service-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-field-service-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-service/candidates/dea:journey-touchpoint-field-service-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-service/dea:journey-touchpoint-field-service-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-healthcare-contact-center-voice-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-contact-center-voice-service/candidates/dea:journey-touchpoint-healthcare-contact-center-voice-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-contact-center-voice-service/dea:journey-touchpoint-healthcare-contact-center-voice-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-healthcare-knowledge-base-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-knowledge-base-service/candidates/dea:journey-touchpoint-healthcare-knowledge-base-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-knowledge-base-service/dea:journey-touchpoint-healthcare-knowledge-base-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-healthcare-physical-store-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-physical-store-service/candidates/dea:journey-touchpoint-healthcare-physical-store-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-physical-store-service/dea:journey-touchpoint-healthcare-physical-store-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-insurance-documentation-portal-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/i/dea:journey-touchpoint-insurance-documentation-portal-service/candidates/dea:journey-touchpoint-insurance-documentation-portal-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/i/dea:journey-touchpoint-insurance-documentation-portal-service/dea:journey-touchpoint-insurance-documentation-portal-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-insurance-sales-rep-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/i/dea:journey-touchpoint-insurance-sales-rep-consideration/candidates/dea:journey-touchpoint-insurance-sales-rep-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/i/dea:journey-touchpoint-insurance-sales-rep-consideration/dea:journey-touchpoint-insurance-sales-rep-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-kiosk-self-service-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-awareness/candidates/dea:journey-touchpoint-kiosk-self-service-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-awareness/dea:journey-touchpoint-kiosk-self-service-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-kiosk-self-service-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-consideration/candidates/dea:journey-touchpoint-kiosk-self-service-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-consideration/dea:journey-touchpoint-kiosk-self-service-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-kiosk-self-service-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-loyalty/candidates/dea:journey-touchpoint-kiosk-self-service-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-loyalty/dea:journey-touchpoint-kiosk-self-service-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-kiosk-self-service-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-purchase/candidates/dea:journey-touchpoint-kiosk-self-service-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-purchase/dea:journey-touchpoint-kiosk-self-service-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-kiosk-self-service-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-service/candidates/dea:journey-touchpoint-kiosk-self-service-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-service/dea:journey-touchpoint-kiosk-self-service-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-knowledge-base-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-awareness/candidates/dea:journey-touchpoint-knowledge-base-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-awareness/dea:journey-touchpoint-knowledge-base-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-knowledge-base-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-consideration/candidates/dea:journey-touchpoint-knowledge-base-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-consideration/dea:journey-touchpoint-knowledge-base-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-knowledge-base-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-loyalty/candidates/dea:journey-touchpoint-knowledge-base-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-loyalty/dea:journey-touchpoint-knowledge-base-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-knowledge-base-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-purchase/candidates/dea:journey-touchpoint-knowledge-base-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-purchase/dea:journey-touchpoint-knowledge-base-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-knowledge-base-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-service/candidates/dea:journey-touchpoint-knowledge-base-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-service/dea:journey-touchpoint-knowledge-base-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-live-chat-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-awareness/candidates/dea:journey-touchpoint-live-chat-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-awareness/dea:journey-touchpoint-live-chat-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-live-chat-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-consideration/candidates/dea:journey-touchpoint-live-chat-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-consideration/dea:journey-touchpoint-live-chat-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-live-chat-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-loyalty/candidates/dea:journey-touchpoint-live-chat-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-loyalty/dea:journey-touchpoint-live-chat-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-live-chat-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-purchase/candidates/dea:journey-touchpoint-live-chat-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-purchase/dea:journey-touchpoint-live-chat-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-live-chat-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-service/candidates/dea:journey-touchpoint-live-chat-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-service/dea:journey-touchpoint-live-chat-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-marketplace-listing-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-awareness/candidates/dea:journey-touchpoint-marketplace-listing-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-awareness/dea:journey-touchpoint-marketplace-listing-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-marketplace-listing-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-consideration/candidates/dea:journey-touchpoint-marketplace-listing-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-consideration/dea:journey-touchpoint-marketplace-listing-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-marketplace-listing-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-loyalty/candidates/dea:journey-touchpoint-marketplace-listing-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-loyalty/dea:journey-touchpoint-marketplace-listing-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-marketplace-listing-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-purchase/candidates/dea:journey-touchpoint-marketplace-listing-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-purchase/dea:journey-touchpoint-marketplace-listing-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-marketplace-listing-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-service/candidates/dea:journey-touchpoint-marketplace-listing-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-service/dea:journey-touchpoint-marketplace-listing-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-mobile-app-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-awareness/candidates/dea:journey-touchpoint-mobile-app-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-awareness/dea:journey-touchpoint-mobile-app-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-mobile-app-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-consideration/candidates/dea:journey-touchpoint-mobile-app-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-consideration/dea:journey-touchpoint-mobile-app-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-mobile-app-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-loyalty/candidates/dea:journey-touchpoint-mobile-app-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-loyalty/dea:journey-touchpoint-mobile-app-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-mobile-app-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-purchase/candidates/dea:journey-touchpoint-mobile-app-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-purchase/dea:journey-touchpoint-mobile-app-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-mobile-app-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-service/candidates/dea:journey-touchpoint-mobile-app-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-service/dea:journey-touchpoint-mobile-app-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-organic-search-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-awareness/candidates/dea:journey-touchpoint-organic-search-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-awareness/dea:journey-touchpoint-organic-search-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-organic-search-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-consideration/candidates/dea:journey-touchpoint-organic-search-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-consideration/dea:journey-touchpoint-organic-search-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-organic-search-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-loyalty/candidates/dea:journey-touchpoint-organic-search-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-loyalty/dea:journey-touchpoint-organic-search-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-organic-search-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-purchase/candidates/dea:journey-touchpoint-organic-search-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-purchase/dea:journey-touchpoint-organic-search-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-organic-search-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-service/candidates/dea:journey-touchpoint-organic-search-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-service/dea:journey-touchpoint-organic-search-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-packaging-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-awareness/candidates/dea:journey-touchpoint-packaging-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-awareness/dea:journey-touchpoint-packaging-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-packaging-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-consideration/candidates/dea:journey-touchpoint-packaging-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-consideration/dea:journey-touchpoint-packaging-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-packaging-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-loyalty/candidates/dea:journey-touchpoint-packaging-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-loyalty/dea:journey-touchpoint-packaging-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-packaging-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-purchase/candidates/dea:journey-touchpoint-packaging-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-purchase/dea:journey-touchpoint-packaging-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-packaging-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-service/candidates/dea:journey-touchpoint-packaging-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-service/dea:journey-touchpoint-packaging-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-paid-search-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-awareness/candidates/dea:journey-touchpoint-paid-search-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-awareness/dea:journey-touchpoint-paid-search-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-paid-search-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-consideration/candidates/dea:journey-touchpoint-paid-search-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-consideration/dea:journey-touchpoint-paid-search-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-paid-search-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-loyalty/candidates/dea:journey-touchpoint-paid-search-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-loyalty/dea:journey-touchpoint-paid-search-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-paid-search-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-purchase/candidates/dea:journey-touchpoint-paid-search-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-purchase/dea:journey-touchpoint-paid-search-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-paid-search-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-service/candidates/dea:journey-touchpoint-paid-search-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-service/dea:journey-touchpoint-paid-search-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-partner-referral-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-awareness/candidates/dea:journey-touchpoint-partner-referral-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-awareness/dea:journey-touchpoint-partner-referral-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-partner-referral-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-consideration/candidates/dea:journey-touchpoint-partner-referral-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-consideration/dea:journey-touchpoint-partner-referral-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-partner-referral-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-loyalty/candidates/dea:journey-touchpoint-partner-referral-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-loyalty/dea:journey-touchpoint-partner-referral-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-partner-referral-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-purchase/candidates/dea:journey-touchpoint-partner-referral-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-purchase/dea:journey-touchpoint-partner-referral-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-partner-referral-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-service/candidates/dea:journey-touchpoint-partner-referral-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-service/dea:journey-touchpoint-partner-referral-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-physical-store-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-awareness/candidates/dea:journey-touchpoint-physical-store-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-awareness/dea:journey-touchpoint-physical-store-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-physical-store-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-consideration/candidates/dea:journey-touchpoint-physical-store-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-consideration/dea:journey-touchpoint-physical-store-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-physical-store-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-loyalty/candidates/dea:journey-touchpoint-physical-store-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-loyalty/dea:journey-touchpoint-physical-store-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-physical-store-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-purchase/candidates/dea:journey-touchpoint-physical-store-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-purchase/dea:journey-touchpoint-physical-store-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-physical-store-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-service/candidates/dea:journey-touchpoint-physical-store-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-service/dea:journey-touchpoint-physical-store-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-public-sector-physical-store-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-public-sector-physical-store-purchase/candidates/dea:journey-touchpoint-public-sector-physical-store-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-public-sector-physical-store-purchase/dea:journey-touchpoint-public-sector-physical-store-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-public-sector-surveys-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/p/dea:journey-touchpoint-public-sector-surveys-loyalty/candidates/dea:journey-touchpoint-public-sector-surveys-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/p/dea:journey-touchpoint-public-sector-surveys-loyalty/dea:journey-touchpoint-public-sector-surveys-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-retail-mobile-app-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/r/dea:journey-touchpoint-retail-mobile-app-service/candidates/dea:journey-touchpoint-retail-mobile-app-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/r/dea:journey-touchpoint-retail-mobile-app-service/dea:journey-touchpoint-retail-mobile-app-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-retail-physical-store-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/r/dea:journey-touchpoint-retail-physical-store-purchase/candidates/dea:journey-touchpoint-retail-physical-store-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/r/dea:journey-touchpoint-retail-physical-store-purchase/dea:journey-touchpoint-retail-physical-store-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-review-sites-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-awareness/candidates/dea:journey-touchpoint-review-sites-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-awareness/dea:journey-touchpoint-review-sites-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-review-sites-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-consideration/candidates/dea:journey-touchpoint-review-sites-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-consideration/dea:journey-touchpoint-review-sites-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-review-sites-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-loyalty/candidates/dea:journey-touchpoint-review-sites-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-loyalty/dea:journey-touchpoint-review-sites-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-review-sites-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-purchase/candidates/dea:journey-touchpoint-review-sites-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-purchase/dea:journey-touchpoint-review-sites-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-review-sites-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-service/candidates/dea:journey-touchpoint-review-sites-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-service/dea:journey-touchpoint-review-sites-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-sales-rep-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-awareness/candidates/dea:journey-touchpoint-sales-rep-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-awareness/dea:journey-touchpoint-sales-rep-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-sales-rep-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-consideration/candidates/dea:journey-touchpoint-sales-rep-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-consideration/dea:journey-touchpoint-sales-rep-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-sales-rep-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-loyalty/candidates/dea:journey-touchpoint-sales-rep-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-loyalty/dea:journey-touchpoint-sales-rep-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-sales-rep-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-purchase/candidates/dea:journey-touchpoint-sales-rep-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-purchase/dea:journey-touchpoint-sales-rep-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-sales-rep-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-service/candidates/dea:journey-touchpoint-sales-rep-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-service/dea:journey-touchpoint-sales-rep-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-social-media-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-awareness/candidates/dea:journey-touchpoint-social-media-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-awareness/dea:journey-touchpoint-social-media-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-social-media-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-consideration/candidates/dea:journey-touchpoint-social-media-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-consideration/dea:journey-touchpoint-social-media-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-social-media-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-loyalty/candidates/dea:journey-touchpoint-social-media-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-loyalty/dea:journey-touchpoint-social-media-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-social-media-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-purchase/candidates/dea:journey-touchpoint-social-media-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-purchase/dea:journey-touchpoint-social-media-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-social-media-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-service/candidates/dea:journey-touchpoint-social-media-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-service/dea:journey-touchpoint-social-media-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-surveys-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-awareness/candidates/dea:journey-touchpoint-surveys-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-awareness/dea:journey-touchpoint-surveys-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-surveys-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-consideration/candidates/dea:journey-touchpoint-surveys-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-consideration/dea:journey-touchpoint-surveys-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-surveys-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-loyalty/candidates/dea:journey-touchpoint-surveys-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-loyalty/dea:journey-touchpoint-surveys-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-surveys-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-purchase/candidates/dea:journey-touchpoint-surveys-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-purchase/dea:journey-touchpoint-surveys-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-surveys-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-service/candidates/dea:journey-touchpoint-surveys-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-service/dea:journey-touchpoint-surveys-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-technology-community-forum-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/t/dea:journey-touchpoint-technology-community-forum-loyalty/candidates/dea:journey-touchpoint-technology-community-forum-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/t/dea:journey-touchpoint-technology-community-forum-loyalty/dea:journey-touchpoint-technology-community-forum-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-telecom-contact-center-voice-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/t/dea:journey-touchpoint-telecom-contact-center-voice-loyalty/candidates/dea:journey-touchpoint-telecom-contact-center-voice-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/t/dea:journey-touchpoint-telecom-contact-center-voice-loyalty/dea:journey-touchpoint-telecom-contact-center-voice-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-telecom-physical-store-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/t/dea:journey-touchpoint-telecom-physical-store-purchase/candidates/dea:journey-touchpoint-telecom-physical-store-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/t/dea:journey-touchpoint-telecom-physical-store-purchase/dea:journey-touchpoint-telecom-physical-store-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-travel-kiosk-self-service-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/t/dea:journey-touchpoint-travel-kiosk-self-service-service/candidates/dea:journey-touchpoint-travel-kiosk-self-service-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/t/dea:journey-touchpoint-travel-kiosk-self-service-service/dea:journey-touchpoint-travel-kiosk-self-service-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-travel-mobile-app-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/t/dea:journey-touchpoint-travel-mobile-app-service/candidates/dea:journey-touchpoint-travel-mobile-app-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/t/dea:journey-touchpoint-travel-mobile-app-service/dea:journey-touchpoint-travel-mobile-app-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-utilities-billing-statements-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/u/dea:journey-touchpoint-utilities-billing-statements-service/candidates/dea:journey-touchpoint-utilities-billing-statements-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/u/dea:journey-touchpoint-utilities-billing-statements-service/dea:journey-touchpoint-utilities-billing-statements-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-utilities-field-service-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/u/dea:journey-touchpoint-utilities-field-service-service/candidates/dea:journey-touchpoint-utilities-field-service-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/u/dea:journey-touchpoint-utilities-field-service-service/dea:journey-touchpoint-utilities-field-service-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-website-awareness
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-awareness/candidates/dea:journey-touchpoint-website-awareness.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-awareness/dea:journey-touchpoint-website-awareness.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-website-consideration
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-consideration/candidates/dea:journey-touchpoint-website-consideration.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-consideration/dea:journey-touchpoint-website-consideration.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-website-loyalty
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-loyalty/candidates/dea:journey-touchpoint-website-loyalty.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-loyalty/dea:journey-touchpoint-website-loyalty.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-website-purchase
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-purchase/candidates/dea:journey-touchpoint-website-purchase.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-purchase/dea:journey-touchpoint-website-purchase.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
-  - candidate_count: 2
-    canonical_count: 0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:journey-touchpoint-website-service
     last_modified: '2026-12-06'
-    lifecycle_status: candidate
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-service/candidates/dea:journey-touchpoint-website-service.yaml
+    lifecycle_status: active
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-service/dea:journey-touchpoint-website-service.yaml
     research_count: 0
     retired_count: 0
-    state: candidate
-    type: unknown
-    version: 0.0.0
+    state: canonical
+    type: JourneyTouchpoint
+    version: 0.1.0
   id: dea:catalog-journey-touchpoints
   metamodel_version: 1.0.0
   name: Journey Touchpoint
@@ -1587,429 +1587,429 @@ catalog:
   research_registers:
   - entity_id: dea:journey-touchpoint-banking-contact-center-voice-service
     files: []
-    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-contact-center-voice-service/candidates/research/
+    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-contact-center-voice-service/research/
   - entity_id: dea:journey-touchpoint-banking-mobile-app-purchase
     files: []
-    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-mobile-app-purchase/candidates/research/
+    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-mobile-app-purchase/research/
   - entity_id: dea:journey-touchpoint-banking-physical-store-purchase
     files: []
-    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-physical-store-purchase/candidates/research/
+    path: entities/v1-alpha/b/dea:journey-touchpoint-banking-physical-store-purchase/research/
   - entity_id: dea:journey-touchpoint-billing-statements-awareness
     files: []
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-awareness/candidates/research/
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-awareness/research/
   - entity_id: dea:journey-touchpoint-billing-statements-consideration
     files: []
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-consideration/candidates/research/
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-consideration/research/
   - entity_id: dea:journey-touchpoint-billing-statements-loyalty
     files: []
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-loyalty/candidates/research/
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-loyalty/research/
   - entity_id: dea:journey-touchpoint-billing-statements-purchase
     files: []
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-purchase/candidates/research/
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-purchase/research/
   - entity_id: dea:journey-touchpoint-billing-statements-service
     files: []
-    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-service/candidates/research/
+    path: entities/v1-alpha/b/dea:journey-touchpoint-billing-statements-service/research/
   - entity_id: dea:journey-touchpoint-chatbot-awareness
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-awareness/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-awareness/research/
   - entity_id: dea:journey-touchpoint-chatbot-consideration
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-consideration/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-consideration/research/
   - entity_id: dea:journey-touchpoint-chatbot-loyalty
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-loyalty/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-loyalty/research/
   - entity_id: dea:journey-touchpoint-chatbot-purchase
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-purchase/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-purchase/research/
   - entity_id: dea:journey-touchpoint-chatbot-service
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-service/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-chatbot-service/research/
   - entity_id: dea:journey-touchpoint-commerce-media-marketplace-listing-consideration
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-commerce-media-marketplace-listing-consideration/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-commerce-media-marketplace-listing-consideration/research/
   - entity_id: dea:journey-touchpoint-community-forum-awareness
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-awareness/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-awareness/research/
   - entity_id: dea:journey-touchpoint-community-forum-consideration
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-consideration/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-consideration/research/
   - entity_id: dea:journey-touchpoint-community-forum-loyalty
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-loyalty/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-loyalty/research/
   - entity_id: dea:journey-touchpoint-community-forum-purchase
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-purchase/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-purchase/research/
   - entity_id: dea:journey-touchpoint-community-forum-service
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-service/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-community-forum-service/research/
   - entity_id: dea:journey-touchpoint-contact-center-voice-awareness
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-awareness/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-awareness/research/
   - entity_id: dea:journey-touchpoint-contact-center-voice-consideration
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-consideration/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-consideration/research/
   - entity_id: dea:journey-touchpoint-contact-center-voice-loyalty
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-loyalty/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-loyalty/research/
   - entity_id: dea:journey-touchpoint-contact-center-voice-purchase
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-purchase/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-purchase/research/
   - entity_id: dea:journey-touchpoint-contact-center-voice-service
     files: []
-    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-service/candidates/research/
+    path: entities/v1-alpha/c/dea:journey-touchpoint-contact-center-voice-service/research/
   - entity_id: dea:journey-touchpoint-direct-mail-awareness
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-awareness/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-awareness/research/
   - entity_id: dea:journey-touchpoint-direct-mail-consideration
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-consideration/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-consideration/research/
   - entity_id: dea:journey-touchpoint-direct-mail-loyalty
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-loyalty/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-loyalty/research/
   - entity_id: dea:journey-touchpoint-direct-mail-purchase
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-purchase/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-purchase/research/
   - entity_id: dea:journey-touchpoint-direct-mail-service
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-service/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-direct-mail-service/research/
   - entity_id: dea:journey-touchpoint-documentation-portal-awareness
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-awareness/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-awareness/research/
   - entity_id: dea:journey-touchpoint-documentation-portal-consideration
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-consideration/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-consideration/research/
   - entity_id: dea:journey-touchpoint-documentation-portal-loyalty
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-loyalty/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-loyalty/research/
   - entity_id: dea:journey-touchpoint-documentation-portal-purchase
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-purchase/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-purchase/research/
   - entity_id: dea:journey-touchpoint-documentation-portal-service
     files: []
-    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-service/candidates/research/
+    path: entities/v1-alpha/d/dea:journey-touchpoint-documentation-portal-service/research/
   - entity_id: dea:journey-touchpoint-education-events-webinars-awareness
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-education-events-webinars-awareness/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-education-events-webinars-awareness/research/
   - entity_id: dea:journey-touchpoint-education-live-chat-consideration
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-education-live-chat-consideration/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-education-live-chat-consideration/research/
   - entity_id: dea:journey-touchpoint-email-awareness
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-awareness/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-awareness/research/
   - entity_id: dea:journey-touchpoint-email-consideration
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-consideration/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-consideration/research/
   - entity_id: dea:journey-touchpoint-email-loyalty
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-loyalty/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-loyalty/research/
   - entity_id: dea:journey-touchpoint-email-purchase
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-purchase/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-purchase/research/
   - entity_id: dea:journey-touchpoint-email-service
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-email-service/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-email-service/research/
   - entity_id: dea:journey-touchpoint-events-webinars-awareness
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-awareness/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-awareness/research/
   - entity_id: dea:journey-touchpoint-events-webinars-consideration
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-consideration/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-consideration/research/
   - entity_id: dea:journey-touchpoint-events-webinars-loyalty
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-loyalty/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-loyalty/research/
   - entity_id: dea:journey-touchpoint-events-webinars-purchase
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-purchase/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-purchase/research/
   - entity_id: dea:journey-touchpoint-events-webinars-service
     files: []
-    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-service/candidates/research/
+    path: entities/v1-alpha/e/dea:journey-touchpoint-events-webinars-service/research/
   - entity_id: dea:journey-touchpoint-field-service-awareness
     files: []
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-awareness/candidates/research/
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-awareness/research/
   - entity_id: dea:journey-touchpoint-field-service-consideration
     files: []
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-consideration/candidates/research/
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-consideration/research/
   - entity_id: dea:journey-touchpoint-field-service-loyalty
     files: []
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-loyalty/candidates/research/
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-loyalty/research/
   - entity_id: dea:journey-touchpoint-field-service-purchase
     files: []
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-purchase/candidates/research/
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-purchase/research/
   - entity_id: dea:journey-touchpoint-field-service-service
     files: []
-    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-service/candidates/research/
+    path: entities/v1-alpha/f/dea:journey-touchpoint-field-service-service/research/
   - entity_id: dea:journey-touchpoint-healthcare-contact-center-voice-service
     files: []
-    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-contact-center-voice-service/candidates/research/
+    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-contact-center-voice-service/research/
   - entity_id: dea:journey-touchpoint-healthcare-knowledge-base-service
     files: []
-    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-knowledge-base-service/candidates/research/
+    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-knowledge-base-service/research/
   - entity_id: dea:journey-touchpoint-healthcare-physical-store-service
     files: []
-    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-physical-store-service/candidates/research/
+    path: entities/v1-alpha/h/dea:journey-touchpoint-healthcare-physical-store-service/research/
   - entity_id: dea:journey-touchpoint-insurance-documentation-portal-service
     files: []
-    path: entities/v1-alpha/i/dea:journey-touchpoint-insurance-documentation-portal-service/candidates/research/
+    path: entities/v1-alpha/i/dea:journey-touchpoint-insurance-documentation-portal-service/research/
   - entity_id: dea:journey-touchpoint-insurance-sales-rep-consideration
     files: []
-    path: entities/v1-alpha/i/dea:journey-touchpoint-insurance-sales-rep-consideration/candidates/research/
+    path: entities/v1-alpha/i/dea:journey-touchpoint-insurance-sales-rep-consideration/research/
   - entity_id: dea:journey-touchpoint-kiosk-self-service-awareness
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-awareness/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-awareness/research/
   - entity_id: dea:journey-touchpoint-kiosk-self-service-consideration
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-consideration/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-consideration/research/
   - entity_id: dea:journey-touchpoint-kiosk-self-service-loyalty
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-loyalty/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-loyalty/research/
   - entity_id: dea:journey-touchpoint-kiosk-self-service-purchase
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-purchase/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-purchase/research/
   - entity_id: dea:journey-touchpoint-kiosk-self-service-service
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-service/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-kiosk-self-service-service/research/
   - entity_id: dea:journey-touchpoint-knowledge-base-awareness
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-awareness/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-awareness/research/
   - entity_id: dea:journey-touchpoint-knowledge-base-consideration
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-consideration/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-consideration/research/
   - entity_id: dea:journey-touchpoint-knowledge-base-loyalty
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-loyalty/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-loyalty/research/
   - entity_id: dea:journey-touchpoint-knowledge-base-purchase
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-purchase/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-purchase/research/
   - entity_id: dea:journey-touchpoint-knowledge-base-service
     files: []
-    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-service/candidates/research/
+    path: entities/v1-alpha/k/dea:journey-touchpoint-knowledge-base-service/research/
   - entity_id: dea:journey-touchpoint-live-chat-awareness
     files: []
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-awareness/candidates/research/
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-awareness/research/
   - entity_id: dea:journey-touchpoint-live-chat-consideration
     files: []
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-consideration/candidates/research/
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-consideration/research/
   - entity_id: dea:journey-touchpoint-live-chat-loyalty
     files: []
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-loyalty/candidates/research/
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-loyalty/research/
   - entity_id: dea:journey-touchpoint-live-chat-purchase
     files: []
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-purchase/candidates/research/
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-purchase/research/
   - entity_id: dea:journey-touchpoint-live-chat-service
     files: []
-    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-service/candidates/research/
+    path: entities/v1-alpha/l/dea:journey-touchpoint-live-chat-service/research/
   - entity_id: dea:journey-touchpoint-marketplace-listing-awareness
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-awareness/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-awareness/research/
   - entity_id: dea:journey-touchpoint-marketplace-listing-consideration
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-consideration/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-consideration/research/
   - entity_id: dea:journey-touchpoint-marketplace-listing-loyalty
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-loyalty/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-loyalty/research/
   - entity_id: dea:journey-touchpoint-marketplace-listing-purchase
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-purchase/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-purchase/research/
   - entity_id: dea:journey-touchpoint-marketplace-listing-service
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-service/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-marketplace-listing-service/research/
   - entity_id: dea:journey-touchpoint-mobile-app-awareness
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-awareness/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-awareness/research/
   - entity_id: dea:journey-touchpoint-mobile-app-consideration
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-consideration/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-consideration/research/
   - entity_id: dea:journey-touchpoint-mobile-app-loyalty
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-loyalty/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-loyalty/research/
   - entity_id: dea:journey-touchpoint-mobile-app-purchase
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-purchase/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-purchase/research/
   - entity_id: dea:journey-touchpoint-mobile-app-service
     files: []
-    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-service/candidates/research/
+    path: entities/v1-alpha/m/dea:journey-touchpoint-mobile-app-service/research/
   - entity_id: dea:journey-touchpoint-organic-search-awareness
     files: []
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-awareness/candidates/research/
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-awareness/research/
   - entity_id: dea:journey-touchpoint-organic-search-consideration
     files: []
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-consideration/candidates/research/
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-consideration/research/
   - entity_id: dea:journey-touchpoint-organic-search-loyalty
     files: []
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-loyalty/candidates/research/
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-loyalty/research/
   - entity_id: dea:journey-touchpoint-organic-search-purchase
     files: []
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-purchase/candidates/research/
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-purchase/research/
   - entity_id: dea:journey-touchpoint-organic-search-service
     files: []
-    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-service/candidates/research/
+    path: entities/v1-alpha/o/dea:journey-touchpoint-organic-search-service/research/
   - entity_id: dea:journey-touchpoint-packaging-awareness
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-awareness/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-awareness/research/
   - entity_id: dea:journey-touchpoint-packaging-consideration
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-consideration/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-consideration/research/
   - entity_id: dea:journey-touchpoint-packaging-loyalty
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-loyalty/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-loyalty/research/
   - entity_id: dea:journey-touchpoint-packaging-purchase
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-purchase/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-purchase/research/
   - entity_id: dea:journey-touchpoint-packaging-service
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-service/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-packaging-service/research/
   - entity_id: dea:journey-touchpoint-paid-search-awareness
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-awareness/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-awareness/research/
   - entity_id: dea:journey-touchpoint-paid-search-consideration
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-consideration/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-consideration/research/
   - entity_id: dea:journey-touchpoint-paid-search-loyalty
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-loyalty/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-loyalty/research/
   - entity_id: dea:journey-touchpoint-paid-search-purchase
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-purchase/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-purchase/research/
   - entity_id: dea:journey-touchpoint-paid-search-service
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-service/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-paid-search-service/research/
   - entity_id: dea:journey-touchpoint-partner-referral-awareness
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-awareness/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-awareness/research/
   - entity_id: dea:journey-touchpoint-partner-referral-consideration
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-consideration/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-consideration/research/
   - entity_id: dea:journey-touchpoint-partner-referral-loyalty
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-loyalty/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-loyalty/research/
   - entity_id: dea:journey-touchpoint-partner-referral-purchase
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-purchase/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-purchase/research/
   - entity_id: dea:journey-touchpoint-partner-referral-service
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-service/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-partner-referral-service/research/
   - entity_id: dea:journey-touchpoint-physical-store-awareness
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-awareness/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-awareness/research/
   - entity_id: dea:journey-touchpoint-physical-store-consideration
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-consideration/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-consideration/research/
   - entity_id: dea:journey-touchpoint-physical-store-loyalty
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-loyalty/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-loyalty/research/
   - entity_id: dea:journey-touchpoint-physical-store-purchase
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-purchase/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-purchase/research/
   - entity_id: dea:journey-touchpoint-physical-store-service
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-service/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-physical-store-service/research/
   - entity_id: dea:journey-touchpoint-public-sector-physical-store-purchase
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-public-sector-physical-store-purchase/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-public-sector-physical-store-purchase/research/
   - entity_id: dea:journey-touchpoint-public-sector-surveys-loyalty
     files: []
-    path: entities/v1-alpha/p/dea:journey-touchpoint-public-sector-surveys-loyalty/candidates/research/
+    path: entities/v1-alpha/p/dea:journey-touchpoint-public-sector-surveys-loyalty/research/
   - entity_id: dea:journey-touchpoint-retail-mobile-app-service
     files: []
-    path: entities/v1-alpha/r/dea:journey-touchpoint-retail-mobile-app-service/candidates/research/
+    path: entities/v1-alpha/r/dea:journey-touchpoint-retail-mobile-app-service/research/
   - entity_id: dea:journey-touchpoint-retail-physical-store-purchase
     files: []
-    path: entities/v1-alpha/r/dea:journey-touchpoint-retail-physical-store-purchase/candidates/research/
+    path: entities/v1-alpha/r/dea:journey-touchpoint-retail-physical-store-purchase/research/
   - entity_id: dea:journey-touchpoint-review-sites-awareness
     files: []
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-awareness/candidates/research/
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-awareness/research/
   - entity_id: dea:journey-touchpoint-review-sites-consideration
     files: []
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-consideration/candidates/research/
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-consideration/research/
   - entity_id: dea:journey-touchpoint-review-sites-loyalty
     files: []
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-loyalty/candidates/research/
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-loyalty/research/
   - entity_id: dea:journey-touchpoint-review-sites-purchase
     files: []
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-purchase/candidates/research/
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-purchase/research/
   - entity_id: dea:journey-touchpoint-review-sites-service
     files: []
-    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-service/candidates/research/
+    path: entities/v1-alpha/r/dea:journey-touchpoint-review-sites-service/research/
   - entity_id: dea:journey-touchpoint-sales-rep-awareness
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-awareness/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-awareness/research/
   - entity_id: dea:journey-touchpoint-sales-rep-consideration
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-consideration/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-consideration/research/
   - entity_id: dea:journey-touchpoint-sales-rep-loyalty
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-loyalty/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-loyalty/research/
   - entity_id: dea:journey-touchpoint-sales-rep-purchase
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-purchase/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-purchase/research/
   - entity_id: dea:journey-touchpoint-sales-rep-service
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-service/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-sales-rep-service/research/
   - entity_id: dea:journey-touchpoint-social-media-awareness
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-awareness/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-awareness/research/
   - entity_id: dea:journey-touchpoint-social-media-consideration
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-consideration/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-consideration/research/
   - entity_id: dea:journey-touchpoint-social-media-loyalty
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-loyalty/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-loyalty/research/
   - entity_id: dea:journey-touchpoint-social-media-purchase
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-purchase/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-purchase/research/
   - entity_id: dea:journey-touchpoint-social-media-service
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-service/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-social-media-service/research/
   - entity_id: dea:journey-touchpoint-surveys-awareness
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-awareness/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-awareness/research/
   - entity_id: dea:journey-touchpoint-surveys-consideration
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-consideration/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-consideration/research/
   - entity_id: dea:journey-touchpoint-surveys-loyalty
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-loyalty/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-loyalty/research/
   - entity_id: dea:journey-touchpoint-surveys-purchase
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-purchase/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-purchase/research/
   - entity_id: dea:journey-touchpoint-surveys-service
     files: []
-    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-service/candidates/research/
+    path: entities/v1-alpha/s/dea:journey-touchpoint-surveys-service/research/
   - entity_id: dea:journey-touchpoint-technology-community-forum-loyalty
     files: []
-    path: entities/v1-alpha/t/dea:journey-touchpoint-technology-community-forum-loyalty/candidates/research/
+    path: entities/v1-alpha/t/dea:journey-touchpoint-technology-community-forum-loyalty/research/
   - entity_id: dea:journey-touchpoint-telecom-contact-center-voice-loyalty
     files: []
-    path: entities/v1-alpha/t/dea:journey-touchpoint-telecom-contact-center-voice-loyalty/candidates/research/
+    path: entities/v1-alpha/t/dea:journey-touchpoint-telecom-contact-center-voice-loyalty/research/
   - entity_id: dea:journey-touchpoint-telecom-physical-store-purchase
     files: []
-    path: entities/v1-alpha/t/dea:journey-touchpoint-telecom-physical-store-purchase/candidates/research/
+    path: entities/v1-alpha/t/dea:journey-touchpoint-telecom-physical-store-purchase/research/
   - entity_id: dea:journey-touchpoint-travel-kiosk-self-service-service
     files: []
-    path: entities/v1-alpha/t/dea:journey-touchpoint-travel-kiosk-self-service-service/candidates/research/
+    path: entities/v1-alpha/t/dea:journey-touchpoint-travel-kiosk-self-service-service/research/
   - entity_id: dea:journey-touchpoint-travel-mobile-app-service
     files: []
-    path: entities/v1-alpha/t/dea:journey-touchpoint-travel-mobile-app-service/candidates/research/
+    path: entities/v1-alpha/t/dea:journey-touchpoint-travel-mobile-app-service/research/
   - entity_id: dea:journey-touchpoint-utilities-billing-statements-service
     files: []
-    path: entities/v1-alpha/u/dea:journey-touchpoint-utilities-billing-statements-service/candidates/research/
+    path: entities/v1-alpha/u/dea:journey-touchpoint-utilities-billing-statements-service/research/
   - entity_id: dea:journey-touchpoint-utilities-field-service-service
     files: []
-    path: entities/v1-alpha/u/dea:journey-touchpoint-utilities-field-service-service/candidates/research/
+    path: entities/v1-alpha/u/dea:journey-touchpoint-utilities-field-service-service/research/
   - entity_id: dea:journey-touchpoint-website-awareness
     files: []
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-awareness/candidates/research/
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-awareness/research/
   - entity_id: dea:journey-touchpoint-website-consideration
     files: []
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-consideration/candidates/research/
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-consideration/research/
   - entity_id: dea:journey-touchpoint-website-loyalty
     files: []
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-loyalty/candidates/research/
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-loyalty/research/
   - entity_id: dea:journey-touchpoint-website-purchase
     files: []
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-purchase/candidates/research/
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-purchase/research/
   - entity_id: dea:journey-touchpoint-website-service
     files: []
-    path: entities/v1-alpha/w/dea:journey-touchpoint-website-service/candidates/research/
+    path: entities/v1-alpha/w/dea:journey-touchpoint-website-service/research/
   status: active
   version: 0.1.0

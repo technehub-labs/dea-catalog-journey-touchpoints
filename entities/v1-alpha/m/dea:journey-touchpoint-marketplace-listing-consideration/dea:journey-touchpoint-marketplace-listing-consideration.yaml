@@ -1,0 +1,51 @@
+id: dea:journey-touchpoint-marketplace-listing-consideration
+type: JourneyTouchpoint
+name: Marketplace listing — Consideration
+description: The marketplace listing touchpoint as exercised in the consideration journey stage. The journey
+  stage in which the customer evaluates alternatives (NN/g journey-mapping guide stage taxonomy). A cross-industry
+  journey-touchpoint archetype composed from published channel and stage enumerations (see evidence).
+version: 0.1.0
+lifecycle_status: active
+evidence:
+  sources:
+  - kind: published-document
+    reference: NN/g customer-journey mapping guide (https://www.nngroup.com/articles/customer-journey-mapping/);
+      Salesforce customer-journey channels inventory (https://www.salesforce.com/resources/articles/customer-journey/)
+  rationale: 'Composition of published enumerations: the channel and the journey stage are each traceable
+    to the cited publications; the archetype names their intersection. No unpublished touchpoint is asserted.'
+metadata:
+  catalog: technehub-labs/dea-catalog-journey-touchpoints
+  metamodel_version: v0.8.0
+  industries:
+  - cross-industry
+  sub_classification: 'channel: Marketplace listing; stage: Consideration'
+  status: active
+  admission:
+    cr: CR-JT-CAT-03
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+    basis: evidence cited per record (published-document sources); ladder passage completed at admission
+tags:
+- cross-industry
+- stage-consideration
+- channel-marketplace-listing
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-06'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  source_and_evidence: Candidate corpus admission; evidence sources cited per record.
+  review_date: '2026-12-06'
