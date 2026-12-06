@@ -1,0 +1,28 @@
+id: dea:journey-touchpoint-travel-kiosk-self-service-service
+type: JourneyTouchpoint
+name: Airport self-service check-in kiosk (travel)
+description: 'The sector-specific form of the kiosk / self-service terminal touchpoint in the service
+  and support journey stage: Airport self-service check-in kiosk. Industry extension of a cross-industry
+  archetype; the sector journey-map publication naming this form is cited (see evidence).'
+version: 0.1.0
+lifecycle_status: proposed
+evidence:
+  sources:
+  - kind: published-document
+    reference: NN/g customer-journey mapping guide (https://www.nngroup.com/articles/customer-journey-mapping/);
+      Salesforce customer-journey channels inventory (https://www.salesforce.com/resources/articles/customer-journey/)
+  - kind: published-document
+    reference: Published airline passenger journey maps
+  rationale: 'Composition of published enumerations: the channel and the journey stage are each traceable
+    to the cited publications; the archetype names their intersection. No unpublished touchpoint is asserted.'
+metadata:
+  catalog: technehub-labs/dea-catalog-journey-touchpoints
+  metamodel_version: v0.8.0
+  industries:
+  - cross-industry
+  - travel
+  sub_classification: 'sector: travel; channel: Kiosk / self-service terminal; stage: Service and support'
+tags:
+- travel
+- stage-service
+- channel-kiosk-self-service
